@@ -1,0 +1,12 @@
+IMPRIMERIE CLÉMENT — Maquette du nouveau site
+==============================================
+
+Pour voir le site :
+  1. Décompressez ce dossier.
+  2. Double-cliquez sur « index.html ».
+  Il s'ouvre dans votre navigateur (Chrome, Safari, Firefox ou Edge récents).
+
+Une connexion internet est nécessaire (polices, animations 3D, images).
+
+Il s'agit d'une maquette de travail : certains textes et visuels
+sont provisoires (mentions « À compléter »).
